@@ -18,17 +18,17 @@ skills on the way to Solutions Engineering and Forward Deployed Engineering role
 - Workflow automation and debugging failed executions (Temporal Web UI)
 - Building Python portfolio projects: Streamlit, Pandas, SQLite, next FastAPI and PostgreSQL
 
-#### 📌 Featured project
+#### 📌 Featured projects
 
 | Project | What it shows | Stack |
 |---|---|---|
-| [**enterprise-crm-analytics**](https://github.com/Kishore310121/enterprise-crm-analytics) | Sales CRM dashboard: morning brief, pipeline funnel, agent execution, activity tracking and account pipeline, with global filters, a tested metrics layer, CI, and a CRM-transformation case study | Python · Streamlit · Pandas · Plotly · SQLite |
+| [**crm-data-sync-engine**](https://github.com/Kishore310121/crm-data-sync-engine) | Spreadsheet → CRM sync over REST: validation and normalisation, key matching with field-level diffs, dry-run plans, retries with idempotent creates, conflict detection, read-back verification, results written back to the sheet. Includes a mock CRM API with fault injection | Python · FastAPI · httpx · Pandas · SQLite · Google Sheets API |
+| [**enterprise-crm-analytics**](https://github.com/Kishore310121/enterprise-crm-analytics) | Sales CRM dashboard: morning brief, pipeline funnel, agent execution, activity tracking and account pipeline, with global filters, a tested metrics layer, and a CRM-transformation case study | Python · Streamlit · Pandas · Plotly · SQLite |
 
-#### 🛠️ Up next (in progress, built one at a time)
+#### 🛠️ Up next (built one at a time)
 
 | Project | Idea |
 |---|---|
-| `crm-data-sync-engine` | Spreadsheet ↔ CRM sync: validation, record matching, duplicate detection, sync reports, retries and logs |
 | `workflow-monitoring-debugger` | Simulator for inspecting workflow executions: activity inputs and outputs, failures, history |
 | `customer-support-analytics` | Support tickets → CSAT and SLA metrics, with incremental sync to Google Sheets |
 | `enterprise-app-builder` | Small configurable app builder: business objects, dynamic forms, simple workflows, RBAC |
